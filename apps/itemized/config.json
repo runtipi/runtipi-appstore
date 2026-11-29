@@ -14,7 +14,7 @@
   "description": "Self-hosted household inventory management, expiration tracking, barcode scanning, push notifications, and universal QR label printing.",
   "short_desc": "Household inventory, expiration tracking, and barcode scanning.",
   "author": "itemizedapp",
-  "website": "https://demo.itemizedapp.com",
+  "website": "https://itemizedapp.com",
   "source": "https://github.com/itemizedapp/itemized",
   "form_fields": [],
   "supported_architectures": ["arm64", "amd64"],
