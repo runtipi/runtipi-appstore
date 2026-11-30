@@ -4,7 +4,7 @@
   "services": [
     {
       "name": "memos",
-      "image": "neosmemo/memos:26.11.2",
+      "image": "neosmemo/memos:26.11.3",
       "isMain": true,
       "internalPort": 5230,
       "volumes": [
