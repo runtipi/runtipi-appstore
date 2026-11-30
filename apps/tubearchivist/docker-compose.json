@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "tubearchivist",
-      "image": "bbilly1/tubearchivist:v0.6.0",
+      "image": "bbilly1/tubearchivist:v0.6.1",
       "isMain": true,
       "internalPort": 8000,
       "user": "1000:1000",
