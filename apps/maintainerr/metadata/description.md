@@ -30,7 +30,7 @@ Currently, <b>Maintainerr</b> supports rule parameters from these apps :
 
 # Preview
 
-![image](https://raw.githubusercontent.com/jorenn92/Maintainerr/main/ui/public/screenshots/overview_screenshot.png)
-![image](https://raw.githubusercontent.com/jorenn92/Maintainerr/main/ui/public/screenshots/rules_screenshot.png)
-![image](https://raw.githubusercontent.com/jorenn92/Maintainerr/main/ui/public/screenshots/collections_screenshot.png)
-![image](https://raw.githubusercontent.com/jorenn92/Maintainerr/main/ui/public/screenshots/rule_example_screenshot.png)
+![image](https://raw.githubusercontent.com/Maintainerr/unraid-templates/main/screenshots/overlays.png)
+![image](https://raw.githubusercontent.com/Maintainerr/unraid-templates/main/screenshots/rules.png)
+![image](https://raw.githubusercontent.com/Maintainerr/unraid-templates/main/screenshots/collections.png)
+![image](https://raw.githubusercontent.com/Maintainerr/unraid-templates/main/screenshots/rule-config.png)
