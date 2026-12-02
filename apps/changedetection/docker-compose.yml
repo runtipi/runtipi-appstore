@@ -1,6 +1,6 @@
 services:
   changedetection:
-    image: ghcr.io/dgtlmoon/changedetection.io:0.70.4
+    image: ghcr.io/dgtlmoon/changedetection.io:0.71.1
     hostname: changedetection
     volumes:
       - ${APP_DATA_DIR}/data:/datastore
