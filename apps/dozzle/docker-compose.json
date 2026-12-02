@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "dozzle",
-      "image": "amir20/dozzle:v11.5.0",
+      "image": "amir20/dozzle:v11.6.0",
       "isMain": true,
       "internalPort": 8080,
       "environment": [
