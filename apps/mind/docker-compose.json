@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "mind",
-      "image": "mrcas/mind:v1.5.3",
+      "image": "mrcas/mind:v1.5.4",
       "isMain": true,
       "internalPort": 8080,
       "environment": [
