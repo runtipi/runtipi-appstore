@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "cloudflared",
-      "image": "wisdomsky/cloudflared-web:2026.11.2",
+      "image": "wisdomsky/cloudflared-web:2026.12.0",
       "isMain": true,
       "internalPort": 14333,
       "networkMode": "host",
