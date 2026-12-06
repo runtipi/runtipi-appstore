@@ -6,8 +6,8 @@
   "exposable": true,
   "dynamic_config": true,
   "id": "wallos",
-  "tipi_version": 182,
-  "version": "5.13.0",
+  "tipi_version": 184,
+  "version": "5.13.1",
   "categories": ["finance"],
   "description": "Open-Source Personal Subscription Tracker",
   "short_desc": "Open-Source Personal Subscription Tracker",
@@ -17,6 +17,6 @@
   "form_fields": [],
   "supported_architectures": ["amd64", "arm64"],
   "created_at": 1691943801422,
-  "updated_at": 1796034316250,
+  "updated_at": 1796564212234,
   "min_tipi_version": "4.5.0"
 }
