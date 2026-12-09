@@ -1,0 +1,20 @@
+services:
+  ai-relay:
+    image: ghcr.io/moyufamily/ai-relay:3.3.2
+    volumes:
+      - ${APP_DATA_DIR}/data:/app/data
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - HOSTNAME=0.0.0.0
+      - RELAY_DATA_DIR=/app/data
+      - RELAY_API_KEY=${RELAY_API_KEY}
+      - RELAY_ADMIN_KEY=${RELAY_ADMIN_KEY}
+      - DEPLOY_URL=${APP_PROTOCOL:-http}://${APP_DOMAIN}
+      - ENABLE_SELF_HOSTED_CRON=true
+    x-runtipi:
+      internal_port: 3000
+      is_main: true
+x-runtipi:
+  schema_version: 2
+
