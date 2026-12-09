@@ -1,0 +1,46 @@
+{
+  "$schema": "../app-info-schema.json",
+  "name": "AI Relay",
+  "port": 8742,
+  "uid": 1001,
+  "gid": 1001,
+  "available": true,
+  "exposable": true,
+  "dynamic_config": true,
+  "id": "ai-relay",
+  "tipi_version": 1,
+  "version": "3.3.2",
+  "categories": [
+    "ai",
+    "development"
+  ],
+  "description": "Lightweight personal multi-relay AI API gateway unifying OpenAI (/v1, /v1/responses), Claude (/v1/messages), and Gemini Native (/v1beta) for Claude Code, Codex, and Antigravity with Tier failover, 429 cooldown, 402 quarantine, and unified balance probing.",
+  "short_desc": "Personal multi-relay AI API gateway for OpenAI, Claude, and Gemini Native.",
+  "author": "MoyuFamily",
+  "source": "https://github.com/MoyuFamily/ai-relay",
+  "website": "https://airelay.moyuday.com/demo",
+  "form_fields": [
+    {
+      "type": "random",
+      "label": "Relay API Key",
+      "min": 32,
+      "max": 32,
+      "env_variable": "RELAY_API_KEY"
+    },
+    {
+      "type": "random",
+      "label": "Admin Console Key",
+      "min": 32,
+      "max": 32,
+      "env_variable": "RELAY_ADMIN_KEY"
+    }
+  ],
+  "supported_architectures": [
+    "arm64",
+    "amd64"
+  ],
+  "created_at": 1796823730493,
+  "updated_at": 1796823730493,
+  "min_tipi_version": "4.8.0"
+}
+
