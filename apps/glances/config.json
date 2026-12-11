@@ -6,7 +6,7 @@
   "exposable": false,
   "dynamic_config": true,
   "id": "glances",
-  "tipi_version": 18,
+  "tipi_version": 20,
   "version": "4.5.3.2",
   "categories": ["utilities"],
   "description": "Glances is an open-source system cross-platform monitoring tool. It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc.",
@@ -17,7 +17,7 @@
   "form_fields": [],
   "supported_architectures": ["arm64", "amd64"],
   "created_at": 1691943801422,
-  "updated_at": 1775219673275,
+  "updated_at": 1797021301015,
   "force_pull": false,
   "min_tipi_version": "4.5.0"
 }
