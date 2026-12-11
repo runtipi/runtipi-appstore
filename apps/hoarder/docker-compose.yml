@@ -54,7 +54,7 @@ services:
     labels:
       runtipi.managed: true
   hoarder-meilisearch:
-    image: getmeili/meilisearch:v1.59
+    image: getmeili/meilisearch:v1.60
     container_name: hoarder-meilisearch
     restart: unless-stopped
     environment:
