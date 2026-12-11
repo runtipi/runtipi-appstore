@@ -59,7 +59,7 @@
     },
     {
       "name": "hoarder-meilisearch",
-      "image": "getmeili/meilisearch:v1.59",
+      "image": "getmeili/meilisearch:v1.60",
       "environment": [
         {
           "key": "MEILI_NO_ANALYTICS",
