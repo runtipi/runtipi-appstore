@@ -1,31 +1,31 @@
 services:
   bookstack:
-    image: 'lscr.io/linuxserver/bookstack:26.09.20260929'
+    image: lscr.io/linuxserver/bookstack:26.12.20261208
     volumes:
-      - '${APP_DATA_DIR}/data/config:/config'
+      - ${APP_DATA_DIR}/data/config:/config
     environment:
-      - 'TZ=${TZ}'
-      - 'APP_URL=${APP_PROTOCOL:-http}://${APP_DOMAIN}'
-      - 'APP_KEY=base64:${APP_KEY}'
-      - 'DB_HOST=bookstack-db'
-      - 'DB_USERNAME=tipi'
-      - 'DB_PASSWORD=${BOOKSTACK_DB_PASS}'
-      - 'DB_DATABASE=bookstackapp'
+      - TZ=${TZ}
+      - APP_URL=${APP_PROTOCOL:-http}://${APP_DOMAIN}
+      - APP_KEY=base64:${APP_KEY}
+      - DB_HOST=bookstack-db
+      - DB_USERNAME=tipi
+      - DB_PASSWORD=${BOOKSTACK_DB_PASS}
+      - DB_DATABASE=bookstackapp
     depends_on:
-      - 'bookstack-db'
+      - bookstack-db
     x-runtipi:
       internal_port: 80
       is_main: true
   bookstack-db:
-    image: 'lscr.io/linuxserver/mariadb'
+    image: lscr.io/linuxserver/mariadb
     volumes:
-      - '${APP_DATA_DIR}/data/db:/config'
+      - ${APP_DATA_DIR}/data/db:/config
     environment:
-      - 'TZ=${TZ}'
-      - 'MYSQL_ROOT_PASSWORD=${ROOT_ACCESS_PASSWORD}'
-      - 'MYSQL_DATABASE=bookstackapp'
-      - 'MYSQL_USER=tipi'
-      - 'MYSQL_PASSWORD=${BOOKSTACK_DB_PASS}'
+      - TZ=${TZ}
+      - MYSQL_ROOT_PASSWORD=${ROOT_ACCESS_PASSWORD}
+      - MYSQL_DATABASE=bookstackapp
+      - MYSQL_USER=tipi
+      - MYSQL_PASSWORD=${BOOKSTACK_DB_PASS}
     x-runtipi:
       is_main: false
 x-runtipi:
