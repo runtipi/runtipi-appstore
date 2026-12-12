@@ -1,0 +1,38 @@
+{
+  "$schema": "../app-info-schema.json",
+  "name": "Playmat",
+  "port": 8742,
+  "uid": 1000,
+  "gid": 1000,
+  "available": true,
+  "exposable": true,
+  "dynamic_config": true,
+  "id": "playmat",
+  "tipi_version": 1,
+  "version": "v0.4.0",
+  "categories": ["gaming"],
+  "description": "Self-hosted web client and server for XMage, the open-source Magic: The Gathering rules engine. Play against AI, Career mode, or friends in any browser.",
+  "short_desc": "Self-hosted browser client and server for XMage (Magic: The Gathering).",
+  "author": "arcanite24",
+  "source": "https://github.com/arcanite24/playmat",
+  "website": "https://arcanite24.github.io/playmat/",
+  "form_fields": [
+    {
+      "type": "text",
+      "label": "Server Memory (JVM Heap)",
+      "default": "2g",
+      "required": false,
+      "env_variable": "XMAGE_MEMORY"
+    },
+    {
+      "type": "password",
+      "label": "Admin Password (optional)",
+      "required": false,
+      "env_variable": "XMAGE_ADMIN_PASSWORD"
+    }
+  ],
+  "supported_architectures": ["arm64", "amd64"],
+  "created_at": 1797115719000,
+  "updated_at": 1797115719000,
+  "min_tipi_version": "4.8.0"
+}
