@@ -1,0 +1,37 @@
+{
+  "$schema": "../app-info-schema.json",
+  "name": "Sendwerk",
+  "port": 8080,
+  "uid": 10001,
+  "gid": 10001,
+  "available": true,
+  "exposable": true,
+  "dynamic_config": false,
+  "id": "sendwerk",
+  "tipi_version": 1,
+  "version": "0.3.1",
+  "categories": [
+    "files"
+  ],
+  "description": "Sendwerk is a file transfer service for your own server. Uploads are chunked and resume after a broken connection, downloads are streamed, and every link can carry an expiry date and a download limit. It also works the other way round: a file request names what is wanted and until when, and the other person uploads without an account. Chunks go to the disk or to an S3 bucket.",
+  "short_desc": "Send files as a link or a mail, or ask someone for files with a deadline.",
+  "author": "Sebastian Hochreiter",
+  "source": "https://github.com/sebastianhochreiter/sendwerk",
+  "website": "https://sebastianhochreiter.github.io/sendwerk/",
+  "form_fields": [
+    {
+      "type": "random",
+      "label": "Access code",
+      "min": 12,
+      "max": 24,
+      "required": true,
+      "env_variable": "SENDWERK_ACCESS_CODE"
+    }
+  ],
+  "supported_architectures": [
+    "amd64"
+  ],
+  "created_at": 1797117881249,
+  "updated_at": 1797117881249,
+  "min_tipi_version": "4.8.0"
+}
