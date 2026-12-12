@@ -11,7 +11,8 @@
   "tipi_version": 1,
   "version": "0.3.1",
   "categories": [
-    "files"
+    "data",
+    "utilities"
   ],
   "description": "Sendwerk is a file transfer service for your own server. Uploads are chunked and resume after a broken connection, downloads are streamed, and every link can carry an expiry date and a download limit. It also works the other way round: a file request names what is wanted and until when, and the other person uploads without an account. Chunks go to the disk or to an S3 bucket.",
   "short_desc": "Send files as a link or a mail, or ask someone for files with a deadline.",
@@ -24,8 +25,8 @@
       "label": "Access code",
       "min": 12,
       "max": 24,
-      "required": true,
-      "env_variable": "SENDWERK_ACCESS_CODE"
+      "env_variable": "SENDWERK_ACCESS_CODE",
+      "required": false
     }
   ],
   "supported_architectures": [
