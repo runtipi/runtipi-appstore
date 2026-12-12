@@ -1,0 +1,17 @@
+services:
+  sendwerk:
+    image: ghcr.io/sebastianhochreiter/sendwerk:v0.3.1
+    volumes:
+    - ${APP_DATA_DIR}/data:/data
+    environment:
+    - SENDWERK_ADDR=0.0.0.0:8080
+    - SENDWERK_STORAGE=/data/chunks
+    - SENDWERK_DB=/data/transfers.db
+    - SENDWERK_AUTH_REQUIRED=1
+    - SENDWERK_ACCESS_CODE=${SENDWERK_ACCESS_CODE}
+    - SENDWERK_BASE_URL=${APP_PROTOCOL:-http}://${APP_DOMAIN}
+    x-runtipi:
+      internal_port: 8080
+      is_main: true
+x-runtipi:
+  schema_version: 2
