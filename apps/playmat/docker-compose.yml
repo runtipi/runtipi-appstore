@@ -1,0 +1,17 @@
+services:
+  playmat:
+    image: ghcr.io/arcanite24/playmat:v0.4.0
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - XMAGE_MEMORY=${XMAGE_MEMORY:-2g}
+      - XMAGE_ADMIN_PASSWORD=${XMAGE_ADMIN_PASSWORD:-}
+      - XMAGE_SERVER_NAME=Playmat
+      - XMAGE_CAREER=on
+    x-runtipi:
+      internal_port: 8080
+      is_main: true
+x-runtipi:
+  schema_version: 2
