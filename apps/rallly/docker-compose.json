@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "rallly",
-      "image": "lukevella/rallly:4.17.3",
+      "image": "lukevella/rallly:4.18.0",
       "isMain": true,
       "internalPort": 3000,
       "environment": [
