@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "wekan",
-      "image": "ghcr.io/wekan/wekan:v13.55",
+      "image": "ghcr.io/wekan/wekan:v13.69",
       "isMain": true,
       "internalPort": 8080,
       "environment": [
