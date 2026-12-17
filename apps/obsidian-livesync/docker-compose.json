@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "obsidian-livesync",
-      "image": "couchdb:3.5.3",
+      "image": "couchdb:3.5.4",
       "isMain": true,
       "internalPort": 5984,
       "environment": [
