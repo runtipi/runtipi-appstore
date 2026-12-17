@@ -1,6 +1,6 @@
 services:
   bookstack:
-    image: lscr.io/linuxserver/bookstack:26.12.20261208
+    image: lscr.io/linuxserver/bookstack:26.12.20261215
     volumes:
       - ${APP_DATA_DIR}/data/config:/config
     environment:
