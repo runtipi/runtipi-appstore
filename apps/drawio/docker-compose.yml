@@ -1,7 +1,7 @@
 version: '3.7'
 services:
   drawio:
-    image: jgraph/drawio:32.8.8
+    image: jgraph/drawio:33.0.3
     ports:
       - ${APP_PORT}:8080
     container_name: drawio
