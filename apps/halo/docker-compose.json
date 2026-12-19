@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "halo",
-      "image": "halohub/halo:2.27.4",
+      "image": "halohub/halo:2.28.0",
       "isMain": true,
       "internalPort": 8090,
       "dependsOn": {
