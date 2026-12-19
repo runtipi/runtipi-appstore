@@ -58,7 +58,7 @@ services:
     labels:
       runtipi.managed: true
   tubearchivist-es:
-    image: elasticsearch:9.5.7
+    image: elasticsearch:9.6.0
     container_name: tubearchivist-es
     restart: always
     environment:
