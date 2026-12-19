@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "rss",
-      "image": "codeberg.org/danb/rss:v2.2.5",
+      "image": "codeberg.org/danb/rss:v2.2.6",
       "isMain": true,
       "internalPort": 80,
       "environment": [
