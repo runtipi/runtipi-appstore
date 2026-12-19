@@ -152,7 +152,7 @@
     },
     {
       "name": "plausible-events-db",
-      "image": "clickhouse/clickhouse-server:26.11.22.26-alpine",
+      "image": "clickhouse/clickhouse-server:26.11.24.18-alpine",
       "environment": [
         {
           "key": "POSTGRES_DB",
