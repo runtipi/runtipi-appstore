@@ -8,7 +8,7 @@
   "port": 2200,
   "id": "mempool",
   "description": "Bitcoin mempool visualizer and blockchain explorer",
-  "tipi_version": 22,
+  "tipi_version": 24,
   "version": "v3.3.2",
   "categories": ["finance"],
   "short_desc": "Bitcoin mempool visualizer and blockchain explorer",
@@ -17,7 +17,7 @@
   "website": "https://mempool.space/",
   "supported_architectures": ["amd64", "arm64"],
   "created_at": 1726923527000,
-  "updated_at": 1792747517150,
+  "updated_at": 1797768031794,
   "form_fields": [
     {
       "type": "text",
