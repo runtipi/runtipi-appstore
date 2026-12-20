@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "grocy",
-      "image": "lscr.io/linuxserver/grocy:4.7.1",
+      "image": "lscr.io/linuxserver/grocy:4.8.0",
       "isMain": true,
       "internalPort": 80,
       "environment": [
