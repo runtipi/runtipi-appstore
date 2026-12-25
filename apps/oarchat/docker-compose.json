@@ -1,0 +1,99 @@
+{
+  "services": [
+    {
+      "name": "oarchat",
+      "image": "ghcr.io/oarchat/oarchat:v1.0.5",
+      "isMain": true,
+      "internalPort": 8091,
+      "environment": [
+        {
+          "key": "APP_ENV",
+          "value": "production"
+        },
+        {
+          "key": "OARCHAT_SELF_HOSTED",
+          "value": "true"
+        },
+        {
+          "key": "DB_MANAGED_CONFIG",
+          "value": "true"
+        },
+        {
+          "key": "PORT",
+          "value": 8091
+        },
+        {
+          "key": "DATABASE_URL",
+          "value": "postgres://omachat:${OARCHAT_DB_PASSWORD}@oarchat-db:5432/omachat"
+        },
+        {
+          "key": "JWT_SECRET",
+          "value": "${OARCHAT_JWT_SECRET}"
+        },
+        {
+          "key": "OARCHAT_ADMIN_BIND",
+          "value": "127.0.0.1:9091"
+        },
+        {
+          "key": "TRUST_PROXY_HEADERS",
+          "value": "true"
+        },
+        {
+          "key": "TRUSTED_PROXY_CIDRS",
+          "value": "172.16.0.0/12,10.0.0.0/8,192.168.0.0/16,127.0.0.1/32"
+        },
+        {
+          "key": "STORAGE_BACKEND",
+          "value": "local"
+        },
+        {
+          "key": "FILES_DIR",
+          "value": "/data/files"
+        }
+      ],
+      "volumes": [
+        {
+          "hostPath": "${APP_DATA_DIR}/data/files",
+          "containerPath": "/data/files"
+        }
+      ],
+      "dependsOn": {
+        "oarchat-db": {
+          "condition": "service_healthy"
+        }
+      }
+    },
+    {
+      "name": "oarchat-db",
+      "image": "postgres:16-alpine",
+      "environment": [
+        {
+          "key": "POSTGRES_USER",
+          "value": "omachat"
+        },
+        {
+          "key": "POSTGRES_PASSWORD",
+          "value": "${OARCHAT_DB_PASSWORD}"
+        },
+        {
+          "key": "POSTGRES_DB",
+          "value": "omachat"
+        }
+      ],
+      "volumes": [
+        {
+          "hostPath": "${APP_DATA_DIR}/data/db",
+          "containerPath": "/var/lib/postgresql/data"
+        }
+      ],
+      "healthCheck": {
+        "interval": "10s",
+        "timeout": "5s",
+        "retries": 5,
+        "test": "pg_isready -U omachat -d omachat"
+      }
+    }
+  ],
+  "schemaVersion": 2,
+  "$schema": "https://schemas.runtipi.io/v2/dynamic-compose.json"
+}
