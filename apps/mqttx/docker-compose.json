@@ -4,7 +4,7 @@
   "services": [
     {
       "name": "mqttx",
-      "image": "emqx/mqttx-web:v1.13.3",
+      "image": "emqx/mqttx-web:v1.14.1",
       "isMain": true,
       "internalPort": 80,
       "volumes": [
