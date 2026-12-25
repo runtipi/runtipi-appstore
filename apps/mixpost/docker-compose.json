@@ -59,10 +59,6 @@
         {
           "hostPath": "${APP_DATA_DIR}/data/mixpost-logs",
           "containerPath": "/var/www/html/storage/logs"
-        },
-        {
-          "hostPath": "${APP_DATA_DIR}/data/nginx/nginx.conf",
-          "containerPath": "/etc/nginx/sites-enabled/default"
         }
       ]
     },
