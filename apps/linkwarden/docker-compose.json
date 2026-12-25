@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "linkwarden",
-      "image": "ghcr.io/linkwarden/linkwarden:v2.17.0",
+      "image": "ghcr.io/linkwarden/linkwarden:v2.18.0",
       "isMain": true,
       "internalPort": 3000,
       "environment": [
