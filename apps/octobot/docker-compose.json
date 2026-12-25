@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "octobot",
-      "image": "drakkarsoftware/octobot:2.1.13",
+      "image": "drakkarsoftware/octobot:3.0.0",
       "isMain": true,
       "internalPort": 5001,
       "environment": [
