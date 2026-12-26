@@ -65,7 +65,7 @@
     },
     {
       "name": "ghostdb",
-      "image": "mariadb:latest",
+      "image": "mysql:8.0.46",
       "environment": [
         {
           "key": "MYSQL_ROOT_PASSWORD",
