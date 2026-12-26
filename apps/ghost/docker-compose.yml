@@ -48,7 +48,7 @@ services:
       runtipi.managed: true
   ghostdb:
     container_name: ghostdb
-    image: mariadb:latest
+    image: mysql:8.0.46
     environment:
       MYSQL_ROOT_PASSWORD: ${GHOST_DATABASE_PASSWORD}
       MYSQL_USER: tipi
