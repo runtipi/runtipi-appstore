@@ -1,0 +1,16 @@
+services:
+  idwick:
+    image: ghcr.io/nvclab/idwick:v0.8.0
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    environment:
+      - OIDC_ISSUER=${APP_PROTOCOL:-http}://${APP_DOMAIN}
+      - DATABASE_URL=sqlite:///data/idwick.db
+      - SERVE_UI=true
+      - MASTER_ENCRYPTION_KEY=${IDWICK_MASTER_ENCRYPTION_KEY}
+      - TRUSTED_PROXIES=172.18.0.0/16,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16
+    x-runtipi:
+      internal_port: 8080
+      is_main: true
+x-runtipi:
+  schema_version: 2

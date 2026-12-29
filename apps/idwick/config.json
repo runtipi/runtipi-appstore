@@ -1,0 +1,33 @@
+{
+  "$schema": "../app-info-schema.json",
+  "name": "idwick",
+  "port": 8600,
+  "uid": 10001,
+  "gid": 10001,
+  "available": true,
+  "exposable": true,
+  "dynamic_config": true,
+  "id": "idwick",
+  "tipi_version": 1,
+  "version": "0.8.0",
+  "categories": ["security"],
+  "description": "Lightweight, headless-first self-hosted OpenID Connect (OIDC) Identity Provider written in Rust (~18 MB RAM) with Passkeys, 2FA, ForwardAuth, and single-file SQLite WAL storage.",
+  "short_desc": "Lightweight self-hosted OIDC Identity Provider in Rust (~18 MB RAM).",
+  "author": "NvcLab",
+  "source": "https://github.com/NvcLab/idwick",
+  "website": "https://idwick.nvclab.com",
+  "form_fields": [
+    {
+      "type": "random",
+      "label": "Master Encryption Key",
+      "min": 64,
+      "max": 64,
+      "encoding": "hex",
+      "env_variable": "IDWICK_MASTER_ENCRYPTION_KEY"
+    }
+  ],
+  "supported_architectures": ["arm64", "amd64"],
+  "created_at": 1798554872903,
+  "updated_at": 1798554872903,
+  "min_tipi_version": "4.8.0"
+}
