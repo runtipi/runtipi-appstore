@@ -1,8 +1,10 @@
 services:
   ocis:
-    image: owncloud/ocis:8.0.6
+    image: owncloud/ocis:9.0.0
     entrypoint: /bin/sh
-    command: ['-c', 'ocis init || true; ocis server']
+    command:
+      - '-c'
+      - ocis init || true; ocis server
     environment:
       - OCIS_URL=${APP_PROTOCOL:-http}://${APP_DOMAIN}
       - OCIS_INSECURE=true
