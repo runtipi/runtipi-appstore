@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "sabnzbd",
-      "image": "lscr.io/linuxserver/sabnzbd:5.2.0",
+      "image": "lscr.io/linuxserver/sabnzbd:5.2.1",
       "isMain": true,
       "internalPort": 8080,
       "environment": [
