@@ -1,10 +1,10 @@
 services:
   opencloud:
-    image: opencloudeu/opencloud-rolling:7.3.0
-    user: 1000:1000
+    image: opencloudeu/opencloud-rolling:9.3.0
+    user: '1000:1000'
     entrypoint: /bin/sh
     command:
-      - -c
+      - '-c'
       - opencloud init || true; opencloud server
     volumes:
       - ${APP_DATA_DIR}/data/config:/etc/opencloud

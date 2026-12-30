@@ -8,8 +8,8 @@
   "exposable": true,
   "dynamic_config": true,
   "id": "opencloud",
-  "tipi_version": 1,
-  "version": "7.3.0",
+  "tipi_version": 2,
+  "version": "9.3.0",
   "categories": ["data", "utilities"],
   "description": "OpenCloud is a modern, lightweight file sync and share platform written in Go. It is a fresh rewrite of the classic ownCloud stack: a single binary that bundles storage, a built-in OpenID Connect identity provider, a web UI and full WebDAV support, so it starts fast and stays light on resources. Sync files with the desktop and mobile clients, share links with permissions and expiry, collaborate on documents through Collabora or OnlyOffice, and keep everything on hardware you control. Note: OpenCloud must be exposed over HTTPS - its identity provider requires an https issuer URL.",
   "short_desc": "Modern, lightweight file sync and share platform written in Go.",
@@ -36,6 +36,6 @@
   ],
   "supported_architectures": ["arm64", "amd64"],
   "created_at": 1785364458514,
-  "updated_at": 1785364458514,
+  "updated_at": 1798640129746,
   "min_tipi_version": "4.5.0"
 }
