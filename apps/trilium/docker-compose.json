@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "trilium",
-      "image": "ghcr.io/triliumnext/trilium:v0.108.1",
+      "image": "ghcr.io/triliumnext/trilium:v0.109.0",
       "isMain": true,
       "internalPort": 8080,
       "environment": [
