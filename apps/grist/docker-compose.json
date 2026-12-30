@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "grist",
-      "image": "gristlabs/grist:1.7.23",
+      "image": "gristlabs/grist:1.7.24",
       "isMain": true,
       "internalPort": 8484,
       "environment": [
