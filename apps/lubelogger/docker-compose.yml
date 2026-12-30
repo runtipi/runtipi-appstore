@@ -1,6 +1,6 @@
 services:
   lubelogger:
-    image: ghcr.io/hargata/lubelogger:v1.7.5
+    image: ghcr.io/hargata/lubelogger:v1.7.7
     container_name: lubelogger
     environment:
       - TZ=${TZ}
