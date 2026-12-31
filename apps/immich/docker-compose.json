@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "immich",
-      "image": "ghcr.io/immich-app/immich-server:v3.4.3",
+      "image": "ghcr.io/immich-app/immich-server:v4.0.0",
       "isMain": true,
       "internalPort": 2283,
       "environment": [
@@ -44,12 +44,16 @@
         {
           "hostPath": "${ROOT_FOLDER_HOST}/media/data/images/immich",
           "containerPath": "/usr/src/app/upload"
+        },
+        {
+          "hostPath": "${APP_DATA_DIR}/data/immich-server-cache",
+          "containerPath": "/cache"
         }
       ]
     },
     {
       "name": "immich-machine-learning",
-      "image": "ghcr.io/immich-app/immich-machine-learning:v3.4.3",
+      "image": "ghcr.io/immich-app/immich-machine-learning:v4.0.0",
       "environment": [
         {
           "key": "NODE_ENV",
@@ -97,7 +101,7 @@
     },
     {
       "name": "immich-db",
-      "image": "ghcr.io/immich-app/postgres:14-vectorchord0.3.0-pgvectors0.2.0",
+      "image": "ghcr.io/immich-app/postgres:19-vectorchord1.5.0-upgrade",
       "environment": [
         {
           "key": "POSTGRES_PASSWORD",
