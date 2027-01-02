@@ -1,0 +1,22 @@
+{
+  "$schema": "../app-info-schema.json",
+  "name": "BestNav",
+  "available": true,
+  "exposable": true,
+  "dynamic_config": true,
+  "port": 10788,
+  "id": "bestnav",
+  "tipi_version": 1,
+  "version": "2.6.0",
+  "categories": ["utilities"],
+  "description": "Modern self-hosted navigation dashboard and system monitor with smart app discovery, seven UI templates, custom feeds, and daily brief.",
+  "short_desc": "Modern self-hosted navigation dashboard & system monitor.",
+  "author": "BestNav Team",
+  "website": "https://nav.bestu.top/",
+  "source": "https://github.com/860016/bestnav",
+  "form_fields": [],
+  "supported_architectures": ["arm64", "amd64"],
+  "created_at": 1798859000000,
+  "updated_at": 1798859000000,
+  "min_tipi_version": "4.5.0"
+}

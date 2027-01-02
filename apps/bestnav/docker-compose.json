@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "$schema": "https://schemas.runtipi.io/v2/dynamic-compose.json",
+  "services": [
+    {
+      "name": "bestnav",
+      "image": "winchtester/bestnav:2.6.0",
+      "isMain": true,
+      "internalPort": 3000,
+      "environment": [
+        {
+          "key": "BESTNAV_HOST_PLATFORM",
+          "value": "runtipi"
+        },
+        {
+          "key": "GOMEMLIMIT",
+          "value": "200MiB"
+        }
+      ],
+      "volumes": [
+        {
+          "hostPath": "${APP_DATA_DIR}/data",
+          "containerPath": "/app/data"
+        }
+      ]
+    }
+  ]
+}
